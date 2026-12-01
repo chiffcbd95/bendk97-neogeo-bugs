@@ -1,6 +1,6 @@
 # BenDk97 Neo Geo ports: bug tracker
 
-Bug reports and feature requests for my Neo Geo ports: Snow Bros, Shadow of the Beast, Knights of the Round, Cosmo Gang the Video, OutRun, Sword of Sodan, R-Type, Pole Position II, Sunset Riders, Mystic Riders, Joe & Mac Caveman Ninja, Tumble Pop and Pu·Li·Ru·La.
+Bug reports and feature requests for my Neo Geo ports: Snow Bros, Shadow of the Beast, Knights of the Round, Cosmo Gang the Video, OutRun, Sword of Sodan, R-Type, Pole Position II, Sunset Riders, Mystic Riders, Joe & Mac Caveman Ninja, Tumble Pop, Pu·Li·Ru·La and Rastan.
 
 Downloads: https://bendk97.itch.io
 

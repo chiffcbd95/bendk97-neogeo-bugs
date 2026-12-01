@@ -25,6 +25,7 @@ body:
         - Joe & Mac Caveman Ninja
         - Tumble Pop
         - Pu·Li·Ru·La
+        - Rastan
     validations:
       required: true
   - type: input
