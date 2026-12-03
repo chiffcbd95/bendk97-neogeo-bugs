@@ -26,6 +26,7 @@ body:
         - Tumble Pop
         - Pu·Li·Ru·La
         - Rastan
+        - Psycho Soldier
     validations:
       required: true
   - type: input
