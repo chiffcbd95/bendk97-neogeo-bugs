@@ -18,6 +18,7 @@ mk tumblep e91e63 "Tumble Pop"
 mk pulirula 14b8a6 "Pu·Li·Ru·La"
 mk rastan a16207 "Rastan"
 mk psychos ff6f00 "Psycho Soldier"
+mk gaiden 1e3a8a "Ninja Gaiden"
 # Platforms
 mk mame c5def5 "Seen on MAME"
 mk fbneo c5def5 "Seen on FBNeo"

@@ -27,6 +27,7 @@ body:
         - Pu·Li·Ru·La
         - Rastan
         - Psycho Soldier
+        - Ninja Gaiden
     validations:
       required: true
   - type: input
