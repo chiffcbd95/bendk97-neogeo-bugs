@@ -28,6 +28,7 @@ body:
         - Rastan
         - Psycho Soldier
         - Ninja Gaiden
+        - Another World
     validations:
       required: true
   - type: input
