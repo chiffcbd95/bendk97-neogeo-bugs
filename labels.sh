@@ -20,6 +20,7 @@ mk rastan a16207 "Rastan"
 mk psychos ff6f00 "Psycho Soldier"
 mk gaiden 1e3a8a "Ninja Gaiden"
 mk anotherworld 4f46e5 "Another World"
+mk dlair be123c "Dragon's Lair"
 # Platforms
 mk mame c5def5 "Seen on MAME"
 mk fbneo c5def5 "Seen on FBNeo"
