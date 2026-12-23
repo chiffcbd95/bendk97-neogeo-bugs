@@ -29,6 +29,7 @@ body:
         - Psycho Soldier
         - Ninja Gaiden
         - Another World
+        - NBA Jam
         - Dragon's Lair
     validations:
       required: true
