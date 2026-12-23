@@ -30,6 +30,7 @@ body:
         - Ninja Gaiden
         - Another World
         - NBA Jam
+        - Dragon's Lair
     validations:
       required: true
   - type: input
