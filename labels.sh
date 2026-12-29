@@ -22,6 +22,7 @@ mk gaiden 1e3a8a "Ninja Gaiden"
 mk anotherworld 4f46e5 "Another World"
 mk nbajam 1d4ed8 "NBA Jam"
 mk dlair be123c "Dragon's Lair"
+mk starblade 0891b2 "Starblade"
 # Platforms
 mk mame c5def5 "Seen on MAME"
 mk fbneo c5def5 "Seen on FBNeo"
