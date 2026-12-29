@@ -31,6 +31,7 @@ body:
         - Another World
         - NBA Jam
         - Dragon's Lair
+        - Starblade
     validations:
       required: true
   - type: input
